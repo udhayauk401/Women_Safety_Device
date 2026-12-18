@@ -43,6 +43,10 @@ Women_Safety_Device.ino
 
 ![Women Safety Device Prototype](prototype.jpg.jpeg)
 
+![Prototype Result](prototype.jpg)
+
+**Figure:** Women Safety Device v6 – Final Prototype.
+
 ## Author
 Women Safety Device Project
 
