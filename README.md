@@ -41,7 +41,7 @@ The Women Safety Device is an ESP32-based safety system designed to help improve
 Women_Safety_Device.ino
 ## Prototype
 
-![Women Safety Device Prototype](prototype.jpg)
+![Women Safety Device Prototype](prototype.jpg.jpeg)
 
 ## Author
 Women Safety Device Project
