@@ -1,2 +1,47 @@
-# Women_Safety_Device
-Women_Safety_Device  is an IoT-based women safety and emergency alert system designed to improve women's personal security. The device uses an ESP32 microcontroller, GPS module, and GSM communication to provide real-time location tracking and emergency notifications.
+# Women Safety Device 
+
+## Project Overview
+The Women Safety Device is an ESP32-based safety system designed to help improve personal security through emergency alerts, location tracking, and sensor monitoring.
+
+## Features
+- ESP32 microcontroller
+- GPS location tracking
+- GSM-based emergency communication
+- MPU6050 motion and fall detection
+- MAX30102 heart-rate monitoring
+- SOS emergency button
+- Voice command support
+- Wi-Fi-based monitoring dashboard
+
+## Hardware Components
+- ESP32 Development Board
+- NEO-6M GPS Module
+- SIM800L/SIM800A GSM Module
+- MPU6050 Sensor
+- MAX30102 Heart Rate Sensor
+- SOS Push Button
+- VC-02 Voice Recognition Module
+- Connecting wires and power supply
+
+## Software Requirements
+- Arduino IDE
+- ESP32 Board Package
+- Required Arduino libraries
+
+## How to Run
+1. Download or clone this repository.
+2. Open the `.ino` file in Arduino IDE.
+3. Install the required libraries.
+4. Select your ESP32 board and COM port.
+5. Connect the hardware components.
+6. Upload the code to the ESP32.
+7. Open the Serial Monitor or device dashboard.
+
+## Project Folder
+`Women_Safety_Device
+
+## Author
+Women Safety Device Project
+
+## Note
+Configure your Wi-Fi credentials and emergency contact number before uploading the code. Do not publish private credentials on GitHub.
